@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AWB 旗舰版服务全景 · 企业级定制版交付细节 · Accio Work</title>
+<meta name="description" content="AWB 旗舰版服务全景一张图：4 阶段端到端服务落地闭环、7 大专家池 37 项能力可选、2 次 FDE 驻场、30+30 天服务周期、100% 企业沉淀资产。">
+<style>
+:root{
+  --ink:#0E1116;--green:#0E2A22;--acc:#2F7D5B;--acc-soft:#EAF3EE;
+  --line:#E4E1D8;--line2:#EFEDE6;--bg:#F5F4F0;--card:#fff;
+  --tx:#171B20;--tx2:#454C56;--tx3:#646B78;--gold:#D08A3E;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-size:15px;line-height:1.75;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em}
+
+/* 顶栏 */
+.bp-bar{position:sticky;top:0;z-index:50;background:#0D1214;border-bottom:1px solid rgba(255,255,255,.08)}
+.bp-bar-in{max-width:1400px;margin:0 auto;padding:0 30px;height:62px;display:flex;align-items:center;gap:14px;position:relative}
+.bp-brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.bp-logo{width:27px;height:27px;border-radius:7px;background:#1B2427;color:#fff;font-weight:800;font-size:14px;
+  display:grid;place-items:center;border:1px solid rgba(255,255,255,.16)}
+.bp-brand-t{color:#F3F1EB;font-weight:700;font-size:14.5px}
+.bp-tag{font-size:11px;color:#CFCBC0;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);
+  padding:2px 7px;border-radius:4px;font-weight:600}
+.bp-nav{display:flex;align-items:center;gap:6px;position:absolute;left:50%;transform:translateX(-50%)}
+.bp-nav a{color:#98A1A4;font-size:12.5px;display:flex;align-items:center;gap:6px;padding:8px 12px;position:relative;border-radius:6px}
+.bp-nav a b{color:#5D686C;font-weight:700;font-size:11px;letter-spacing:.04em}
+.bp-nav a.on{color:#F2F0EA}
+.bp-nav a.on b{color:#7FCDA9}
+.bp-nav a.on:after{content:"";position:absolute;left:12px;right:12px;bottom:-2px;height:2px;background:#4FA57C;border-radius:2px}
+.bp-nav a:hover{color:#E7E4DC}
+.bp-bar-r{margin-left:auto;display:flex;align-items:center;gap:14px;flex:0 0 auto}
+.bp-back{color:#98A1A4;font-size:12.5px;white-space:nowrap}
+.bp-back:hover{color:#E7E4DC}
+.bp-print{background:#fff;color:#0E1116;border:0;border-radius:6px;padding:8px 14px;font-size:12.5px;font-weight:650;
+  cursor:pointer;font-family:inherit;white-space:nowrap}
+.bp-print:hover{background:#EFEDE6}
+
+/* 版心 */
+.bp-wrap{max-width:1400px;margin:0 auto;padding:26px 30px 70px}
+
+/* Hero */
+.bp-hero{display:grid;grid-template-columns:1.16fr .84fr;gap:20px}
+.bp-hero-l{background:var(--card);border:1px solid var(--line2);border-radius:20px;padding:44px 46px 38px;
+  display:flex;flex-direction:column}
+.bp-eyebrow{display:flex;align-items:center;gap:9px;font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;
+  color:#7B7666;font-weight:700}
+.bp-eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.bp-hero-l h1{margin:15px 0 0;font-size:clamp(29px,3vw,45px);line-height:1.16;color:#11151A}
+.bp-lead{margin:18px 0 0;color:var(--tx2);font-size:15px;line-height:1.95;max-width:62ch}
+.bp-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:auto;padding-top:38px}
+.bp-chip{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#3B424C;background:#FAF9F5;
+  border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-weight:550}
+.bp-chip em{font-style:normal;font-size:12px}
+
+.bp-hero-r{background:linear-gradient(158deg,#10312A 0%,#0C241E 55%,#091913 100%);border-radius:20px;
+  padding:28px 26px 20px;color:#E7EFEA;position:relative;overflow:hidden}
+.bp-hero-r:before{content:"";position:absolute;right:-90px;top:-120px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(79,165,124,.18),transparent 70%)}
+.bp-j-label{font-size:10px;letter-spacing:.19em;color:#6FA98A;font-weight:700;text-transform:uppercase}
+.bp-hero-r h2{margin:9px 0 18px;font-size:22px;color:#F4F8F5;font-weight:750;letter-spacing:-.01em}
+.bp-j{display:flex;align-items:center;gap:14px;border:1px solid rgba(255,255,255,.12);border-radius:12px;
+  padding:12px 15px;margin-bottom:9px;background:rgba(255,255,255,.035);position:relative}
+.bp-j em{font-style:normal;font-size:12.5px;font-weight:700;color:#5F8E77;letter-spacing:.05em;flex:0 0 auto}
+.bp-j b{display:block;font-size:14px;color:#EDF4EF;font-weight:650}
+.bp-j span{display:block;font-size:11.5px;color:#8FA79C;margin-top:1px}
+.bp-j i{margin-left:auto;font-style:normal;font-size:10.5px;color:#93C4AB;background:rgba(79,165,124,.14);
+  border:1px solid rgba(120,200,165,.22);padding:3px 9px;border-radius:99px;white-space:nowrap;flex:0 0 auto}
+
+/* 指标 */
+.bp-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+.bp-m{background:#fff;border:1px solid var(--line2);border-radius:16px;padding:17px 19px;display:flex;gap:11px}
+.bp-m .ic{font-size:18px;line-height:1.35;flex:0 0 auto}
+.bp-m b{display:block;font-size:14px;font-weight:750;color:#11151A;letter-spacing:-.01em}
+.bp-m span{display:block;font-size:11.5px;color:var(--tx3);margin-top:5px;line-height:1.7}
+
+/* 区块标题 */
+.bp-sec{margin-top:52px;scroll-margin-top:78px}
+.bp-sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:16px}
+.bp-kicker{font-size:10px;letter-spacing:.19em;color:#8C8674;font-weight:700;text-transform:uppercase}
+.bp-sec-head h2{margin:7px 0 0;font-size:clamp(21px,2.1vw,29px);color:#11151A}
+.bp-sec-head h2 span{font-size:.6em;font-weight:600;color:var(--tx3);letter-spacing:0;margin-left:6px}
+.bp-sec-head p{margin:0;max-width:46ch;color:var(--tx3);font-size:11.5px;line-height:1.8;text-align:right}
+
+/* 交付阶段表 */
+.bp-card{background:#fff;border:1px solid var(--line2);border-radius:18px;padding:13px}
+.bp-scroll{overflow-x:auto}
+.bp-tbl{width:100%;border-collapse:separate;border-spacing:7px;min-width:1080px}
+.bp-tbl th,.bp-tbl td{text-align:left;vertical-align:top}
+.bp-tbl thead th{border-radius:12px;padding:13px 15px}
+.bp-tbl thead th.c0{background:#12181A;color:#E9E7E0;width:168px}
+.bp-tbl thead th.c0 b{display:block;font-size:10px;letter-spacing:.12em;color:#8D9A99;font-weight:700}
+.bp-tbl thead th.c0 span{display:block;margin-top:9px;font-size:13.5px;font-weight:700}
+.bp-tbl thead th.step{background:#F6F7F5;border:1px solid var(--line2)}
+.bp-tbl thead th.step i{display:block;font-style:normal;font-size:9.5px;letter-spacing:.09em;color:var(--acc);font-weight:750}
+.bp-tbl thead th.step b{display:block;margin-top:5px;font-size:13.5px;font-weight:750;color:#11151A}
+.bp-tbl thead th.step span{display:block;margin-top:4px;font-size:11px;color:var(--tx3);font-weight:500}
+.bp-tbl td.lab{background:#F7F8F6;border:1px solid var(--line2);border-radius:12px;padding:15px;width:168px}
+.bp-tbl tbody tr:nth-of-type(1) td.lab{background:#F1F8F3;border-color:#DCEAE0}
+.bp-tbl tbody tr:nth-of-type(2) td.lab{background:#F6FAF5;border-color:#E2EDE1}
+.bp-tbl tbody tr:nth-of-type(3) td.lab{background:#FDF6EA;border-color:#F0E3CD}
+.bp-tbl td.lab .ic{font-size:15px}
+.bp-tbl td.lab b{display:block;margin-top:8px;font-size:13px;font-weight:750;color:#11151A}
+.bp-tbl td.lab span{display:block;margin-top:4px;font-size:10.5px;color:var(--tx3);line-height:1.65}
+.bp-tbl td.cell{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:13px 15px}
+.badge{display:inline-block;font-size:10.5px;font-weight:700;color:#8A510F;background:#FBF0DC;border:1px solid #F0DBB6;
+  border-radius:5px;padding:2px 8px;margin-bottom:9px;letter-spacing:.01em}
+ul.bul{margin:0;padding:0;list-style:none}
+ul.bul li{position:relative;padding-left:14px;font-size:12px;line-height:1.85;color:#3D444E;margin-bottom:6px}
+ul.bul li:last-child{margin-bottom:0}
+ul.bul li:before{content:"";position:absolute;left:0;top:7px;width:5px;height:5px;border-radius:1px;background:#9BB8AA}
+ul.docs li{padding:9px 11px;border:1px solid var(--line2);border-radius:9px;background:#FCFCFB;margin-bottom:7px}
+ul.docs li:before{display:none}
+ul.docs li b{display:block;font-size:12px;color:#11151A;font-weight:750}
+ul.docs li span{display:block;font-size:11px;color:#5A6270;line-height:1.7;margin-top:3px}
+
+/* 能力矩阵 */
+.bp-matrix{background:#fff;border:1px solid var(--line2);border-radius:18px;padding:20px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.bp-x{border:1px solid var(--line2);border-radius:14px;padding:17px}
+.bp-x-h{display:flex;align-items:center;gap:8px}
+.bp-x-h .ic{font-size:15px}
+.bp-x-h b{font-size:14.5px;font-weight:750;color:#11151A}
+.bp-x-h em{margin-left:auto;font-style:normal;font-size:10.5px;color:#1E6B4E;background:var(--acc-soft);
+  border:1px solid #CFE6DA;border-radius:5px;padding:2px 8px;font-weight:700;white-space:nowrap}
+.bp-x-d{margin:8px 0 13px;font-size:11.5px;color:#5A6270;position:relative;padding-left:13px;line-height:1.7}
+.bp-x-d:before{content:"●";position:absolute;left:0;top:0;color:var(--gold);font-size:7px}
+.bp-x ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.bp-x li{border:1px solid var(--line2);border-radius:9px;padding:9px 11px;background:#FCFCFB}
+.bp-x li b{font-size:12px;font-weight:750;color:#11151A}
+.bp-x li span{display:block;font-size:11px;color:#5A6270;line-height:1.7;margin-top:2px}
+
+/* 页脚 */
+.bp-foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;
+  gap:16px;font-size:11.5px;color:#8A8471;flex-wrap:wrap}
+.bp-foot a:hover{color:#11151A}
+
+@media (max-width:1180px){
+  .bp-hero{grid-template-columns:1fr}
+  .bp-metrics{grid-template-columns:repeat(2,1fr)}
+  .bp-matrix{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:820px){
+  .bp-wrap{padding:18px 16px 48px}
+  .bp-bar-in{padding:0 16px;height:56px}
+  .bp-nav{display:none}
+  .bp-tag{display:none}
+  .bp-hero-l{padding:26px 22px 24px}
+  .bp-metrics{grid-template-columns:1fr}
+  .bp-matrix{grid-template-columns:1fr;padding:14px}
+  .bp-sec-head{flex-direction:column;align-items:flex-start}
+  .bp-sec-head p{text-align:left;max-width:none}
+  .bp-sec{margin-top:38px}
+  .bp-back{display:none}
+}
+@media print{
+  body{background:#fff}
+  .bp-bar,.bp-foot .back{display:none}
+  .bp-wrap{max-width:none;padding:0}
+  .bp-hero,.bp-metrics,.bp-matrix,.bp-card,.bp-tbl tr,.bp-x{break-inside:avoid}
+  .bp-tbl{min-width:0;border-spacing:3px}
+  .bp-sec{margin-top:16px}
+  @page{size:A3 landscape;margin:8mm}
+}
+</style>
+</head>
+<body>
+
+<div class="bp-bar">
+  <div class="bp-bar-in">
+    <a class="bp-brand" href="index.html#/" title="返回门户首页">
+      <span class="bp-logo">A</span><span class="bp-brand-t">Accio Work</span><span class="bp-tag">旗舰版服务蓝图</span>
+    </a>
+    <nav class="bp-nav">
+      <a class="on" href="#stage"><b>01</b>4 阶段服务全景</a>
+      <a href="#matrix"><b>02</b>7 大 AI 专家能力</a>
+    </nav>
+    <div class="bp-bar-r">
+      <button class="bp-print" onclick="window.print()">🖨 打印 / 导出 PDF 一张图</button>
+    </div>
+  </div>
+</div>
+
+<main class="bp-wrap">
+
+  <section class="bp-hero">
+    <div class="bp-hero-l">
+      <div class="bp-eyebrow">AWB FLAGSHIP SERVICE BLUEPRINT</div>
+      <h1>AWB 旗舰版服务全景一张图</h1>
+      <p class="bp-lead">面向国际站 20W+ 旗舰客户打造的高确定性数字化落地体系。通过 FDE 专家 2 次入企驻场切片 + 专属业务 AI 员工（7选4定制）+ 30天闭环上线，为企业沉淀 100% 可带走、可复用的数字化资产。</p>
+      <div class="bp-chips"><span class="bp-chip"><em>🏅</em>20W+ 旗舰客户专属</span><span class="bp-chip"><em>👥</em>7大业务专家可选4款（最多定制 4 位）</span><span class="bp-chip"><em>🧑‍💼</em>2次 FDE 专家入企驻场交付</span><span class="bp-chip"><em>⏱</em>30天集中上线交付 + 30天专属答疑护航</span><span class="bp-chip"><em>💯</em>100% 资产交付归属企业</span></div>
+    </div>
+    <div class="bp-hero-r">
+      <div class="bp-j-label">CUSTOMER JOURNEY · 交付主线</div>
+      <h2>4 阶段端到端服务落地闭环</h2>
+      <div class="bp-j"><em>01</em><div><b>业务调研与价值锁定</b><span>上门驻场切片 明确指标与范围</span></div><i>Week 1</i></div><div class="bp-j"><em>02</em><div><b>方案定制与闭环验证</b><span>专属策略配置 种子业务员跑通 MVP</span></div><i>Week 1–2</i></div><div class="bp-j"><em>03</em><div><b>全量推广与效能爬坡</b><span>分层 SOP 培训 组织化日常标配</span></div><i>Week 3–4</i></div><div class="bp-j"><em>04</em><div><b>价值复盘与资产交接</b><span>北极星 ROI 验收 30天群内护航</span></div><i>Week 4+</i></div>
+    </div>
+  </section>
+
+  <section class="bp-metrics"><div class="bp-m"><div class="ic">👥</div><div><b>最多定制 4 位 AI 员工</b><span>从 7大专家/37项能力池中选定对应能力</span></div></div><div class="bp-m"><div class="ic">🏢</div><div><b>2 次 FDE 驻场交付</b><span>阶段一与阶段三分步入企，扫清断点</span></div></div><div class="bp-m"><div class="ic">⏱</div><div><b>30+30 天服务周期</b><span>30天集中上线(含2次驻场)+30天在线答疑</span></div></div><div class="bp-m"><div class="ic">📦</div><div><b>100% 企业沉淀资产</b><span>策略/提示词/SOP/看板归属企业</span></div></div></section>
+
+  <section class="bp-sec" id="stage">
+    <div class="bp-sec-head">
+      <div><div class="bp-kicker">01 — DELIVERY JOURNEY</div><h2>4 阶段服务全景</h2></div>
+      <p>重点突出 FDE 做什么、客户得到什么，极简协同要求</p>
+    </div>
+    <div class="bp-card"><div class="bp-scroll">
+      <table class="bp-tbl">
+        <thead><tr><th class="c0"><b>STAGE 4 TIMELINE</b><span>交付阶段与周期</span></th><th class="step"><i>STEP 01 · WEEK 1 (DAY 1–3)</i><b>业务调研与价值锁定</b><span>深入一线切片，明确指标与范围</span></th><th class="step"><i>STEP 02 · WEEK 1 末 – WEEK 2</i><b>方案定制与闭环验证</b><span>专属配置，种子选手试用迭代</span></th><th class="step"><i>STEP 03 · WEEK 3 – WEEK 4</i><b>全量推广与效能爬坡</b><span>分层SOP培训，组织化日常标配</span></th><th class="step"><i>STEP 04 · WEEK 4+ (持续运营)</i><b>价值复盘与资产交接</b><span>北极星 ROI 验收 · 30天答疑护航</span></th></tr></thead>
+        <tbody><tr><td class="lab"><div class="ic">🧭</div><b>FDE 专家做什么</b><span>深入一线 · 技术与业务定制专家</span></td><td class="cell"><div class="badge">上门驻场（第一次）</div><ul class="bul"><li>现场真实动作调研：入企观察询盘、跟进与订单实操，抓取流程断点。</li><li>系统与数据摸底：评估客户数据可用性（有 / 无 / 脏），扫清接入障碍。</li><li>目标对齐工作坊：把痛点翻译为可量化的北极星指标（如回复时效压缩至 10 分钟）。</li><li>锁定 7 选 4 范围：敲定交付 AI 专家组合与定制优先级。</li></ul></td><td class="cell"><div class="badge">线上定制</div><ul class="bul"><li>定制 4 位 AI 专家方案：配置专属 Agent 策略、私域提示词工程（Prompt）与定时任务。</li><li>MVP 部署与联调：完成测试环境接入与知识库联调。</li><li>辅导 1–3 位种子业务员试用：收集异常问题并完成方案版本迭代（V1.0 → V2.0）。</li><li>组织 Demo Day 演示：用真实业务跑通验证「能用、好用」。</li></ul></td><td class="cell"><div class="badge">上门驻场（第二次）+ 线上</div><ul class="bul"><li>业务员分角色实操培训：把「试用」转化为日常标准操作习惯。</li><li>管理层数据看板培训：指导管理者通过业务看板指导经营。</li><li>上线首 3 天重点护航：建立高并发监控与实时答疑，防范流失。</li><li>落后团队定点帮扶：追踪活跃度，对使用滞后团队加强辅导。</li><li>标准化 SOP 正式发布：固化团队日常标准动作。</li></ul></td><td class="cell"><div class="badge">结项与护航</div><ul class="bul"><li>商业价值 ROI 终审：比对期初北极星指标，出具结项 ROI 报告。</li><li>企业数字资产完整移交：将配置策略、提示词库、SOP 文档移交企业指定 Owner。</li><li>共建运营期 SLA：从项目制平稳切换为常态运营制。</li><li>开启 30 天线上答疑：专属对接群持续在线答疑，提供精品系列课。</li></ul></td></tr><tr><td class="lab"><div class="ic">🎁</div><b>客户可以得到什么</b><span>实质交付物 · 100% 归属企业</span></td><td class="cell"><ul class="bul docs"><li><b>《企业需求说明书》</b><span>梳理企业业务现状、系统清单与数据可用性评估。</span></li><li><b>《交付范围与 ROI 目标协议》</b><span>锁定 7 选 4 范围清单与北极星成效衡量指标。</span></li></ul></td><td class="cell"><ul class="bul docs"><li><b>《AI 专家定制解决方案包》</b><span>专属 Agent 策略、专属 Prompt 提示词工程与可用环境。</span></li><li><b>《方案验收单与调优记录》</b><span>闭环记录种子团队测试数据与打磨优化版本。</span></li></ul></td><td class="cell"><ul class="bul docs"><li><b>《标准化业务操作 SOP》</b><span>面向业务员实操与管理者层落地的标准操作手册。</span></li><li><b>《业务数据看板（Dashboard）》</b><span>实时监控团队使用活跃度与核心时效达成大屏。</span></li></ul></td><td class="cell"><ul class="bul docs"><li><b>《项目结项与 ROI 验收报告》</b><span>量化证明工时节约与转化提升的商业价值报告。</span></li><li><b>《企业数字资产移交归档包》</b><span>策略、提示词资产完全交接 + 30 天答疑护航。</span></li></ul></td></tr><tr><td class="lab"><div class="ic">🤝</div><b>客户要做什么</b><span>极简协同 · 仅需关键配合</span></td><td class="cell"><div class="badge">极简协同</div><ul class="bul"><li>指定 1 名项目对接人及业务主管配合访谈。</li><li>提供现有产品资料 / 话术样本与必要系统账号权限。</li></ul></td><td class="cell"><div class="badge">极简协同</div><ul class="bul"><li>指派 1–3 名核心业务员作为种子选手试用。</li><li>日常业务中试跑 AI 建议并提供真实反馈。</li></ul></td><td class="cell"><div class="badge">极简协同</div><ul class="bul"><li>组织全员按培训排期参加并在日常中开启使用。</li><li>管理层通过看板关注团队规范执行情况。</li></ul></td><td class="cell"><div class="badge">极简协同</div><ul class="bul"><li>参加结项复盘会，确认 ROI 达成。</li><li>指定内部人员接收资产清单并签字归档。</li></ul></td></tr></tbody>
+      </table>
+    </div></div>
+  </section>
+
+  <section class="bp-sec" id="matrix">
+    <div class="bp-sec-head">
+      <div><div class="bp-kicker">02 — EXPERT CAPABILITY MATRIX</div>
+        <h2>AI 数字员工能力矩阵<span>（7大专家池 · 37项能力可选 · 最多定制 4 位）</span></h2></div>
+      <p>官方标准 7 位外贸 AI 专家，客户可根据当前痛点或需求自由选配 4 位专家深度定制（37 项为全量能力池）</p>
+    </div>
+    <div class="bp-matrix"><div class="bp-x"><div class="bp-x-h"><span class="ic">🎯</span><b>广告专家</b><em>5 项能力</em></div><div class="bp-x-d">分析广告花费效率，诊断投放问题并给出优化方向</div><ul><li><b>广告投入产出分析</b><span>对比花费 / 流量 / 询盘表现，输出投产分析报告与预算优化调整建议。</span></li><li><b>关键词覆盖与低效词诊断</b><span>检查关键词覆盖与转化质量，识别无效浪费词并输出优化清单。</span></li><li><b>P4P 出价与排名表现诊断</b><span>结合排名与成本分析投放性价比，输出排名与 P4P 调价策略。</span></li><li><b>产品 / 地域与创意优化</b><span>对比不同产品与国家投放转化率，制定重点推广与创意素材改进方案。</span></li><li><b>投放异常预警与周期复盘</b><span>实时监控消耗异动与转化跌幅，输出周期复盘报告与防损调整计划。</span></li></ul></div><div class="bp-x"><div class="bp-x-h"><span class="ic">🌐</span><b>市场专家</b><em>5 项能力</em></div><div class="bp-x-d">发现市场机会，明确竞争方向、产品定位与策略</div><ul><li><b>市场趋势与进入研判</b><span>研究目标国家 / 行业的需求趋势与壁垒，输出市场优先级与进入策略。</span></li><li><b>竞品分析与动态监测</b><span>对比竞品价格 / 定位 / 营销表现，输出竞品对比报告与竞争应对方案。</span></li><li><b>蓝海选品与机会验证</b><span>结合市场需求与企业制造优势筛选潜力品，输出选品机会分析报告。</span></li><li><b>差异化定位与卖点提炼</b><span>对照买家痛点与竞品短板，提炼高转化差异化卖点与产品营销定位。</span></li><li><b>重点买家背景研究</b><span>挖掘目标买家企业背景与采购线索，输出深度背调报告与开发切入点。</span></li></ul></div><div class="bp-x"><div class="bp-x-h"><span class="ic">🏢</span><b>店铺管理专家</b><em>5 项能力</em></div><div class="bp-x-d">管理商品资产与内容，提升店铺与商品表现</div><ul><li><b>店铺健康与商品力诊断</b><span>巡检店铺基础表现与商品结构，输出商品问题清单与优化优先级。</span></li><li><b>商品内容与详情页优化</b><span>围绕核心卖点与搜索词，优化商品标题、关键词布局与商详文案。</span></li><li><b>产品图片制作与主体管理</b><span>根据展示规范制作主图 / 场景图 / 差异化变体，整理对应产品视觉素材。</span></li><li><b>商品草稿批量准备与核验</b><span>批量整理产品属性与图文草稿，自动核验必填项与防重一致性。</span></li><li><b>店铺账号与数据基础巡检</b><span>检查账号连接 / 权限与数据可用性，定位影响业务接入的异常隐患。</span></li></ul></div><div class="bp-x"><div class="bp-x-h"><span class="ic">💬</span><b>业务专家</b><em>6 项能力</em></div><div class="bp-x-d">接住询盘，判断需求，推进报价与成交</div><ul><li><b>智能询盘接待</b><span>基于产品知识理解买家诉求，生成多语言回复草稿与追问，支持跨时区值守。</span></li><li><b>买家研判与商机分级</b><span>综合采购需求、时效、信用及沟通表现，输出买家画像与商机评级。</span></li><li><b>报价分析与报价单生成</b><span>结合需求、历史订单及单据比较交易条件，输出报价测算与待确认报价单。</span></li><li><b>谈判卡点诊断与推进</b><span>识别价格 / 信任 / 决策等沟通卡点，制定中英俄话术与谈判预案。</span></li><li><b>跟进计划与执行提醒</b><span>根据客户等级与联系周期智能排序，输出优先名单、日程与超期提醒。</span></li><li><b>履约 / 回款与售后协同</b><span>串联订单 / 物流 / 款项状态，输出履约台账、催款草稿与售后回访任务。</span></li></ul></div><div class="bp-x"><div class="bp-x-h"><span class="ic">💰</span><b>运营专家</b><em>6 项能力</em></div><div class="bp-x-d">持续经营访客、线索与客户池，推动转化与复购</div><ul><li><b>客户资产盘点与价值分层</b><span>汇总互动 / 采购 / 跟进数据，输出客户资产盘点表与分层运营建议。</span></li><li><b>旺铺访客转化与弃购挽回</b><span>识别加购 / 浏览未成交访客，制定重触点邀请清单与弃购挽回跟进计划。</span></li><li><b>沉睡客户盘活与流失预警</b><span>识别长期未互动或采购下降客户，制定差异化唤醒话术与盘活策略。</span></li><li><b>复购机会识别与老客维护</b><span>根据历史采购周期判断复购时机，输出老客关怀与复购触达清单。</span></li><li><b>社媒内容运营与效果复盘</b><span>拆产品卖点转化为多渠道社媒文案，规划发布排期并复盘调整。</span></li><li><b>客户运营工作台与数据整理</b><span>整理询盘与跟进记录，形成日常运营和团队周会可直接使用的统一台账。</span></li></ul></div><div class="bp-x"><div class="bp-x-h"><span class="ic">📊</span><b>经营专家</b><em>5 项能力</em></div><div class="bp-x-d">帮老板看经营结果、定位转化瓶颈、推动执行</div><ul><li><b>经营全景与目标追踪</b><span>汇总询盘 / 订单 / 回款数据，输出分角色经营看板与核心目标差距清单。</span></li><li><b>转化漏斗与增长诊断</b><span>分析流量 → 询盘 → 成交全链路表现，定位损耗环节与改善优先级。</span></li><li><b>经营复盘与行动规划</b><span>结合客户与业务员记录归纳成败经验，输出归因复盘与阶段行动计划。</span></li><li><b>团队接待质检与带教</b><span>检查沟通质量与跟进执行，输出质检报告、短板清单及业务带教建议。</span></li><li><b>绩效方案设计与回溯</b><span>结合岗位职责与历史业务数据设计规则，测算激励效果并调整方案。</span></li></ul></div><div class="bp-x"><div class="bp-x-h"><span class="ic">📚</span><b>企业知识专家</b><em>5 项能力</em></div><div class="bp-x-d">梳理产品、流程与谈单经验，沉淀为团队可复用知识库</div><ul><li><b>产品知识整理与建库</b><span>整理产品参数 / 应用场景与常见疑问，构建结构化品类知识卡与问答库。</span></li><li><b>业务流程梳理与 SOP 沉淀</b><span>梳理接待、跟进与风控流程，沉淀标准化业务操作步骤与检查清单。</span></li><li><b>谈单话术与常见问答沉淀</b><span>提取历史优秀沟通与异议攻防技巧，沉淀可追溯话术库与回复模板。</span></li><li><b>典型案例与团队经验提炼</b><span>从成交与丢单中提炼实战经验，整理为团队带教培训素材与案例库。</span></li><li><b>知识检索与业务回复辅助</b><span>基于企业私域知识库辅助智能检索，提供精准回复草稿与人工确认项。</span></li></ul></div></div>
+  </section>
+
+  <div class="bp-foot">
+    <span>Accio Work · 鹏远Bruce的AI工作坊</span>
+    <span class="back"><a href="index.html#/">← 返回门户首页</a></span>
+  </div>
+
+</main>
+</body>
+</html>
