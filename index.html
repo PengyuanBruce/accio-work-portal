@@ -587,7 +587,7 @@ const SITE = {
       {plan:"企业级定制版", price:"¥200,000", unit:"/ 年",
        note:"全团队铺开 + 专属交付：2 次 FDE 驻场",
        feats:[["积分","400,000 分"],["子账号","50 个"],["适合","集团 / 多店铺矩阵"]],
-       href:"#/item/enterprise-custom-delivery", cta:"查看交付细节 →"}
+       href:"enterprise-custom.html", cta:"查看交付细节 →"}
     ],
     packs: [
       {credits:"20,000 分", price:"¥1099"},
@@ -1027,7 +1027,7 @@ SITE.guides = [
         "席位或积分阶段性不够时，先加购加油包，不必整体升级",
         "20 万企业级定制版：全团队铺开 + 2 次 FDE 驻场 + 4 位 AI 员工定制，按交付方案落地"
       ]},
-      {p:'企业级定制版的完整交付内容（4 阶段闭环、阶段交付物、7 大专家能力池）见 <a href="#/item/enterprise-custom-delivery" style="color:var(--bronze-text);font-weight:600;border-bottom:1px solid currentColor">交付细节页 →</a>'},
+      {p:'企业级定制版的完整交付内容（4 阶段闭环、阶段交付物、7 大专家能力池）见 <a href="enterprise-custom.html" style="color:var(--bronze-text);font-weight:600;border-bottom:1px solid currentColor">交付细节页 →</a>'},
       {quote:"价格与权益可能调整，下单前请以官网与应用内显示为准。"}
     ]
   });
@@ -1125,7 +1125,7 @@ SITE.guides = [
       '<div class="price-grid">'+priceCards+'</div>'+
       '<div class="price-foot">'+
         '<div><strong>企业级定制版</strong>　20 万 / 年，含 2 次 FDE 专家驻场、4 位 AI 员工定制、30 + 30 天落地护航</div>'+
-        '<a class="sec-link" href="#/item/enterprise-custom-delivery">看交付细节 →</a>'+
+        '<a class="sec-link" href="enterprise-custom.html">看交付细节 →</a>'+
       '</div>'+
       '<p style="font-size:12.5px;color:var(--muted);margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline">'+
         '<span>积分加油包（企业）</span>'+
@@ -1254,6 +1254,7 @@ SITE.guides = [
 
   function route(){
     var h = location.hash || "#/";
+    if(/^#\/item\/enterprise-custom-delivery/.test(h)){ location.replace("enterprise-custom.html"); return; }
     var m = h.match(/^#\/item\/(.+)$/);
     if(m){
       var it = MAP[decodeURIComponent(m[1])];
