@@ -235,6 +235,7 @@ h2.sec-title{
 .badge-hot{
   position:absolute;top:-10px;right:20px;background:var(--bronze-text);color:#fff;
   font-size:11px;letter-spacing:.06em;padding:3px 10px;border-radius:99px;font-weight:600;
+  white-space:nowrap;
 }
 .p-plan{font-size:14px;font-weight:600;letter-spacing:.02em;color:var(--ink)}
 .p-price{font-size:34px;font-weight:650;letter-spacing:-.03em;margin:14px 0 2px;line-height:1.1}
@@ -581,10 +582,10 @@ const SITE = {
       {plan:"入门版", price:"¥20,000", unit:"/ 年", note:"小团队起步，先跑通 1–2 个核心场景",
        feats:[["积分","35,000 分"],["子账号","5 个"],["适合","3–5 人先用起来"]],
        cta:"对比全部权益 →"},
-      {plan:"标准版", price:"¥40,000", unit:"/ 年", hot:true, note:"多岗位协同，业务员普遍上手",
+      {plan:"标准版", price:"¥40,000", unit:"/ 年", note:"多岗位协同，业务员普遍上手",
        feats:[["积分","80,000 分"],["子账号","15 个"],["适合","跨部门分工协作"]],
        cta:"对比全部权益 →"},
-      {plan:"企业级定制版", price:"¥200,000", unit:"/ 年",
+      {plan:"企业级定制版", price:"¥200,000", unit:"/ 年", hot:true, badge:"阿里内部交付团队按需定制",
        note:"全团队铺开 + 专属交付：2 次 FDE 驻场",
        feats:[["积分","400,000 分"],["子账号","50 个"],["适合","集团 / 多店铺矩阵"]],
        href:"enterprise-custom.html", cta:"查看交付细节 →"}
@@ -1070,7 +1071,7 @@ SITE.guides = [
 
     var priceCards = P.enterprise.map(function(x){
       return '<a class="price-card'+(x.hot?" featured":"")+'" href="'+(x.href||"#/item/pricing-detail")+'">'+
-        (x.hot?'<span class="badge-hot">多数团队选择</span>':'')+
+        (x.hot?'<span class="badge-hot">'+(x.badge||"多数团队选择")+'</span>':'')+
         '<div class="p-plan">'+x.plan+'</div>'+
         '<div class="p-price">'+x.price+'<small> '+(x.unit||"")+'</small></div>'+
         '<div class="p-note">'+x.note+'</div>'+
