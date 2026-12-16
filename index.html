@@ -256,6 +256,35 @@ h2.sec-title{
   border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
   font-size:13.8px;color:var(--ink-2);
 }
+/* ---- 企业版能力梯度（价格区下方） ---- */
+.cap-ladder{margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 20px}
+.cap-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;margin-bottom:18px}
+.cap-kicker{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze-text);font-weight:600;margin-bottom:7px}
+.cap-head h3{margin:0;font-size:21px;font-weight:650;letter-spacing:-.015em;color:var(--ink)}
+.cap-head p{margin:0;font-size:13px;line-height:1.6;color:var(--muted);max-width:400px}
+.cap-tblbox{border:1px solid var(--line);border-radius:12px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cap-tbl{width:100%;min-width:700px;border-collapse:collapse;font-size:13.5px}
+.cap-tbl th{background:var(--bg-soft);padding:12px 14px;text-align:center;white-space:nowrap;
+  font-size:12.6px;font-weight:600;color:var(--ink);letter-spacing:.02em;border-bottom:1px solid var(--line)}
+.cap-tbl td{padding:14px;text-align:center;white-space:nowrap;vertical-align:middle;
+  color:var(--ink-2);border-bottom:1px solid var(--line)}
+.cap-tbl tr:last-child td{border-bottom:none}
+.cap-tbl th:first-child,.cap-tbl td:first-child{text-align:left;white-space:normal;padding-left:18px}
+.cap-tbl th:first-child{width:42%}
+.cap-name{font-weight:600;font-size:13.8px;color:var(--ink)}
+.cap-sub{display:block;margin-top:4px;font-size:12.3px;line-height:1.55;color:var(--muted)}
+.cap-new{display:inline-block;margin-left:8px;vertical-align:1px;padding:2px 7px;border-radius:99px;
+  font-size:10px;font-weight:700;letter-spacing:.06em;background:#E2F0F5;color:#1B6A86}
+.cap-yes,.cap-no{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:550}
+.cap-yes{color:#1E6B4C}
+.cap-no{color:#A9553A}
+.cap-ic{width:17px;height:17px;border-radius:50%;display:inline-grid;place-items:center;
+  font-size:10px;font-weight:700;line-height:1}
+.cap-yes .cap-ic{background:#E7F3EC;color:#1E6B4C}
+.cap-no .cap-ic{background:#F9EFE9;color:#B4634A}
+.cap-wave{font-size:12.8px;color:var(--ink-2)}
+.cap-wave.pending{color:var(--bronze-text);font-weight:600}
+.cap-note{margin:13px 2px 0;font-size:12.2px;line-height:1.6;color:var(--muted)}
 
 /* ============================================================
    Timeline / steps
@@ -1081,6 +1110,26 @@ SITE.guides = [
         (x.cta ? '<div class="p-cta">'+x.cta+'</div>' : '')+'</a>';
     }).join("");
 
+    /* 企业版能力梯度：版本 × 能力对照 */
+    var capRows = [
+      {n:"Accio Work 基础能力", s:"跑任务、使用/新建智能体、安装插件、定时任务、消息渠道", c:["y","y","y"], w:"已上线"},
+      {n:"积分和用量明细", c:["y","y","y"], w:"已上线"},
+      {n:"企业空间 + 角色管理", c:["n","y","y"], w:"已上线"},
+      {n:"企业资产管理", s:"共享Agent/Skills", c:["n","y","y"], w:"已上线"},
+      {n:"企业记忆与自进化", c:["n","y","y"], w:"预计7月", pend:true},
+      {n:"多店铺同时绑定", isNew:true, c:["n","n","y"], w:"已上线"},
+      {n:"企业知识库", isNew:true, c:["n","n","y"], w:"已上线"}
+    ];
+    var capHTML = capRows.map(function(r){
+      return '<tr><td><span class="cap-name">'+r.n+(r.isNew?'<span class="cap-new">NEW</span>':'')+'</span>'+
+        (r.s?'<span class="cap-sub">'+r.s+'</span>':'')+'</td>'+
+        r.c.map(function(c){
+          return c==="y" ? '<td><span class="cap-yes"><span class="cap-ic">✓</span>支持</span></td>'
+                         : '<td><span class="cap-no"><span class="cap-ic">✕</span>不支持</span></td>';
+        }).join("")+
+        '<td><span class="cap-wave'+(r.pend?" pending":"")+'">'+r.w+'</span></td></tr>';
+    }).join("");
+
     var steps = SITE.steps.map(function(s,i){
       return '<div class="step"><div class="step-n">'+(i+1)+'</div>'+
         '<h4>'+s.t+'</h4><p>'+s.d+'</p></div>';
@@ -1133,6 +1182,18 @@ SITE.guides = [
         P.packs.map(function(x){ return '<span style="white-space:nowrap">'+x.credits+' &nbsp;'+x.price+'</span>'; }).join("")+
         '<span style="color:var(--muted)">价格与权益以官方页面为准</span>'+
       '</p>'+
+      '<div class="cap-ladder">'+
+        '<div class="cap-head"><div>'+
+          '<div class="cap-kicker">Capability Ladder</div>'+
+          '<h3>企业版能力梯度</h3>'+
+        '</div><p>从个人使用到企业治理，七项能力随版本逐级解锁。</p></div>'+
+        '<div class="tbl-wrap"><div class="tbl-scroll cap-tblbox">'+
+          '<table class="cap-tbl"><thead><tr>'+
+            '<th>能力</th><th>个人版</th><th>企业体验版</th><th>企业入门版及以上</th><th>上线节奏</th>'+
+          '</tr></thead><tbody>'+capHTML+'</tbody></table>'+
+        '</div></div>'+
+        '<p class="cap-note">能力梯度依据 AWB 企业版官方介绍整理；上线节奏以官方实际发布为准。</p>'+
+      '</div>'+
     '</div></section>'+
 
 
